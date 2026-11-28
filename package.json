@@ -70,7 +70,7 @@
     "check:package-managers": "node scripts/check-package-manager-contract.mjs"
   },
   "dependencies": {
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.0",
     "zod": "^4.6.2"
   },
   "peerDependencies": {
